@@ -9,5 +9,7 @@
   },
   "homepage": "https://brainliest.com/practice/sets#in-chat",
   "repository": "https://github.com/hira-edu/brainliest-practice",
-  "license": "SEE LICENSE IN README.md"
+  "license": "SEE LICENSE IN README.md",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://brainliest.com/legal/privacy"
 }
