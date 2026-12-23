@@ -1,2 +1,27 @@
-# brainliest-practice
-Brainliest Practice connector for interactive nursing fundamentals and math quizzes in MCP Apps chats.
+# Brainliest Practice
+
+This is the public connector package for integration testing. Availability depends on the server rollout and review by each host.
+
+The connector opens Brainliest’s interactive player inside a compatible MCP Apps chat. It contains only setup metadata and instructions. Brainliest hosts the server, questions and answer checks. The player calculates your score in the chat.
+
+## Connect
+
+Choose the public repository in a host that supports Agent Plugins and remote MCP Apps, or add the following server as a Streamable HTTP connection with no authentication.
+
+```text
+https://brainliest.com/api/practice/mcp/v1/app
+```
+
+Use a host with sandboxed MCP Apps and app-only tool calls enabled. In Kiro, use Crew with Kiro Agent. A tool list alone does not mean the chat can display a player. Availability depends on your host and its settings.
+
+## Try a quiz
+
+Ask “ATI fundamentals practice test”, “Give me 15 measurement and charting math questions” or “Quiz me on percentages with 20 questions”. The first question should appear in the chat and identify Brainliest. Select an answer, check it, read the explanation, move to the next item and finish. Retry the missed questions without leaving the chat. If only text appears, verify that your host renders MCP Apps and allows app-only tool calls.
+
+All three lengths are free. The active player keeps the score locally. Closing or reloading it clears the attempt. The host forwards the subject, set length, question number, version and selected option numbers or reveal request to Brainliest. Keep personal details, passwords and patient information out of requests. The host may retain chat and tool activity under its own policies.
+
+## Terms of use
+
+Brainliest permits use of this connector to access and display the branded player for independent practice. Keep Brainliest attribution visible. No ownership transfers. This permission does not authorize copying the question bank, redistributing exercises, rebranding the player or claiming authorship. The original exercises are independent study material and are not official exam questions or medical advice.
+
+[Privacy](https://brainliest.com/legal/privacy) · [Terms](https://brainliest.com/legal/terms) · [Help](https://brainliest.com/contact)

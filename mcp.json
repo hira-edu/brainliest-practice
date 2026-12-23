@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "brainliest-practice": {
+      "type": "streamable-http",
+      "url": "https://brainliest.com/api/practice/mcp/v1/app"
+    }
+  }
+}

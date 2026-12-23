@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Brainliest",
+    "email": "support@brainliest.com",
+    "url": "https://brainliest.com"
+  },
+  "description": "Practice ATI Fundamentals, measurement and charting math, or percentages in an interactive quiz inside chat. Check answers, review explanations and retry missed questions.",
+  "homepage": "https://brainliest.com/practice/sets",
+  "keywords": [
+    "education",
+    "practice",
+    "fundamentals",
+    "percentages"
+  ],
+  "name": "brainliest-practice",
+  "version": "1.1.0"
+}
