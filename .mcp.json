@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "brainliest-practice": {
+      "type": "http",
+      "url": "https://brainliest.com/api/practice/mcp/v1/claude"
+    }
+  }
+}

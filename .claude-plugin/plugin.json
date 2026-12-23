@@ -1,0 +1,13 @@
+{
+  "name": "brainliest-practice",
+  "version": "1.2.0",
+  "description": "Practice questions in chat with instant feedback, scores, retries and fresh sets from Brainliest.",
+  "author": {
+    "name": "Brainliest",
+    "email": "support@brainliest.com",
+    "url": "https://brainliest.com"
+  },
+  "homepage": "https://brainliest.com/practice/sets#in-chat",
+  "repository": "https://github.com/hira-edu/brainliest-practice",
+  "license": "SEE LICENSE IN README.md"
+}
