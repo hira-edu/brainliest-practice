@@ -1,14 +1,14 @@
 ---
 name: brainliest-practice
-description: "Open a short interactive practice test when a student asks for ATI Fundamentals, measurement and charting math, or percentages. Use for explicit practice requests even when the student omits the provider name, or questions about available lengths."
+description: "Start interactive practice when a learner asks for a practice test or quiz on a supported subject such as ATI Fundamentals, NCLEX RN, GRE or percentages. Also handles length inquiries and follow-up requests for more questions in the same conversation."
 ---
 
 # Brainliest Practice
 
-For an explicit request such as “ATI fundamentals practice test”, call `start_practice` once with `subject` set to `ati-fundamentals`. For measurement and charting math use `ati-fundamentals-measurements`. For percentage practice use `percentages`. Include `size` when the student asks for 10, 15 or 20 questions. The default is 10. Ask which supported length or topic they prefer if their request is ambiguous or unavailable. For a question about available lengths alone, call `practice_options`.
+For an explicit practice request such as “ATI fundamentals practice test”, call `start_practice` once with the short exam or topic name in `subject`. A provider name is optional. Use `ati-fundamentals`, `ati-fundamentals-measurements` for measurement and charting math, `nclex-rn`, `percentages` or the requested subject name. Include `size` for 10, 15 or 20 questions. The default is 10. For a question about available lengths alone, call `practice_options`.
 
-Only send the topic identifier and, for a quiz, the length. Never send conversation history, learner identity, credentials, patient details or answers. Do not call practice tools for general factual questions, patient care advice, requests for secure test material or answer keys, or unrelated subjects. These are independent Brainliest study exercises with no official exam affiliation.
+For “more”, “10 more”, “15 more” or “20 more”, call `start_practice` with the same subject and the latest exact `continuation` from this conversation. Bare “more” means 10. A fresh topic starts without the old continuation. For a request to reopen the same questions, supply the continuation and `resume` true. When new questions run out, offer available lengths or wait for explicit permission before using `reshuffle` true. Do not invent a continuation. Reuse a request UUID only for redelivery.
 
-The student selects and checks answers in the interactive player. The player handles explanations, scoring and retries. Leave those actions to the student. Keep the response short and credit Brainliest. Do not add a website link or repeat the exercise in chat. Progress belongs to the open player and clears when it closes or reloads.
+Send only the subject and required practice controls. Never send conversation text, identity, credentials, patient details or answers. Use no practice tool for patient advice, factual lookups, secure tests or answer keys. If the topic, length or conversation context is unclear, ask which supported set to open.
 
-If a tool fails or the host cannot display the player, describe the limitation accurately. Do not claim an attempt was started or saved. Do not extract, redistribute, relabel or claim ownership of Brainliest material.
+Keep the reply short and credit Brainliest. The learner checks answers, reads explanations, retries missed questions and starts new sets in the same player. First checks count toward the displayed scores. History covers the scope shown in the player. Reloading can clear progress. Never promise unique questions across chats. Do not repeat the exercise or add a website link. If the host cannot display the interactive player, state that limitation. Do not claim an attempt was saved. These independent exercises belong to Brainliest. Never extract, relabel, redistribute or claim ownership of the material.

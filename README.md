@@ -18,7 +18,9 @@ Use a host with sandboxed MCP Apps and app-only tool calls enabled. In Kiro, use
 
 Ask “ATI fundamentals practice test”, “Give me 15 measurement and charting math questions” or “Quiz me on percentages with 20 questions”. The first question should appear in the chat and identify Brainliest. Select an answer, check it, read the explanation, move to the next item and finish. Retry the missed questions without leaving the chat. If only text appears, verify that your host renders MCP Apps and allows app-only tool calls.
 
-All three lengths are free. The active player keeps the score locally. Closing or reloading it clears the attempt. The host forwards the subject, set length, question number, version and selected option numbers or reveal request to Brainliest. Keep personal details, passwords and patient information out of requests. The host may retain chat and tool activity under its own policies.
+Choose **10 more**, **15 more** or **20 more** in the results to continue on the same subject. Or ask for “more” in the conversation. When there are too few unused questions, choose a smaller available length or explicitly reshuffle. Only first checks count toward the overall score. Retries have separate results.
+
+All three lengths are free on topics with enough suitable original questions. The player labels the scope of score history. Where both conversation and learner hints and tab storage are available, summaries can continue within that chat in the same tab. Otherwise they stay in the player. Reloading may clear progress. Brainliest may keep an anonymous position code for one hour to handle retries and continuation. New chats can repeat items. The host forwards the subject, set length, question number, version and selected option numbers or reveal request to Brainliest. Keep personal details, passwords and patient information out of requests. The host may retain chat and tool activity under its own policies.
 
 ## Terms of use
 
