@@ -6,6 +6,10 @@ The connector opens Brainliest’s interactive player inside a compatible MCP Ap
 
 ## Connect
 
+[Add to Kiro](https://kiro.dev/launch/mcp/add?name=brainliest-practice&config=%7B%22url%22%3A%22https%3A%2F%2Fbrainliest.com%2Fapi%2Fpractice%2Fmcp%2Fv1%2Fapp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) · [Email Brainliest support](mailto:support@brainliest.com)
+
+The install link adds only the public remote server. It grants no automatic tool approvals.
+
 Choose the public repository in a host that supports Agent Plugins and remote MCP Apps, or add the following server as a Streamable HTTP connection with no authentication.
 
 ```text
@@ -27,3 +31,4 @@ All three lengths are free on topics with enough suitable original questions. Th
 Brainliest permits use of this connector to access and display the branded player for independent practice. Keep Brainliest attribution visible. No ownership transfers. This permission does not authorize copying the question bank, redistributing exercises, rebranding the player or claiming authorship. The original exercises are independent study material and are not official exam questions or medical advice.
 
 [Privacy](https://brainliest.com/legal/privacy) · [Terms](https://brainliest.com/legal/terms) · [Help](https://brainliest.com/contact)
+
